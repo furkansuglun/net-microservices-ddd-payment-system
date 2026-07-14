@@ -1,0 +1,26 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="docker-compose.yml" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="ApiGateway/ApiGateway.csproj" Id="7b9fa462-79fd-4d51-9d1e-b3816ee608ee" />
+  </Folder>
+  <Folder Name="/src/Services/" />
+  <Folder Name="/src/Services/MerchantService/" />
+  <Folder Name="/src/Services/NotificationService/">
+    <Project Path="NotificationService.API/NotificationService.API.csproj" Id="4a73be5b-92cf-4750-b70f-7e9f4e6a23ba" />
+    <Project Path="NotificationService.Application/NotificationService.Application.csproj" Id="9aea468c-0f09-476a-9183-6441f9c7579d" />
+    <Project Path="NotificationService.Domain/NotificationService.Domain.csproj" />
+    <Project Path="NotificationService.Infrastructure/NotificationService.Infrastructure.csproj" Id="98856f59-8779-4a09-b35a-b019221dd704" />
+  </Folder>
+  <Folder Name="/src/Services/PaymentService/">
+    <Project Path="PaymentService.API/PaymentService.API.csproj" Id="21d4df20-fef1-409b-8b4e-44ea9322485e" />
+    <Project Path="PaymentService.Application/PaymentService.Application.csproj" Id="183b55c2-b6b0-4355-aaa8-4916b19da836" />
+    <Project Path="PaymentService.Domain/PaymentService.Domain.csproj" />
+    <Project Path="PaymentService.Infrastructure/PaymentService.Infrastructure.csproj" Id="d8c69ad2-45c7-4170-b095-adb6125716dc" />
+  </Folder>
+  <Folder Name="/src/Shared/">
+    <Project Path="Shared.Contracts/Shared.Contracts.csproj" />
+  </Folder>
+  <Folder Name="/tests/" />
+</Solution>

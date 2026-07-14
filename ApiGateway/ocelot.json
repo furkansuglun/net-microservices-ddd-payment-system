@@ -1,0 +1,45 @@
+{
+  "Routes": [ // Tüm yönlendirme kuralları
+    {
+      // 📌 UPSTREAM — Client'tan gelen istek
+      // Client şunu çağırır: GET /api/payments/123
+      "UpstreamPathTemplate": "/api/payments/{everything}",
+
+      // Hangi HTTP metodlarına izin ver
+      "UpstreamHttpMethod": [ "GET", "POST", "PUT" ],
+
+      // 📌 DOWNSTREAM — Gateway'in yönlendireceği yer
+      // PaymentService'e şunu gönderir: GET /api/payments/123
+      "DownstreamPathTemplate": "/api/payments/{everything}",
+
+      // HTTP mi HTTPS mi
+      "DownstreamScheme": "http",
+
+      // PaymentService nerede çalışıyor?
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 5001 // PaymentService portu
+        }
+      ]
+    },
+    {
+      // 📌 MerchantService yönlendirmesi
+      "UpstreamPathTemplate": "/api/merchants/{everything}",
+      "UpstreamHttpMethod": [ "GET", "POST" ],
+      "DownstreamPathTemplate": "/api/merchants/{everything}",
+      "DownstreamScheme": "http",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 5002 // MerchantService portu
+        }
+      ]
+    }
+  ],
+
+  // 📌 GATEWAY'İN KENDİ ADRESİ
+  "GlobalConfiguration": {
+    "BaseUrl": "http://localhost:5000"
+  }
+}
